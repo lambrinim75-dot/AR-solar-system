@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>AR Solar System</title>
+
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+
+    <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+</head>
+
+<body style="margin: 0; overflow: hidden;">
+
+<a-scene
+    embedded
+    vr-mode-ui="enabled: false"
+    arjs="trackingMethod: best; sourceType: webcam; debugUIEnabled: false;">
+
+    <!-- MARKER -->
+    <a-marker preset="hiro">
+
+        <!-- SUN -->
+        <a-sphere
+            position="0 0.5 0"
+            radius="0.25"
+            color="yellow">
+        </a-sphere>
+
+        <a-text
+            value="SUN"
+            position="-0.2 0.9 0"
+            scale="0.5 0.5 0.5"
+            color="yellow">
+        </a-text>
+
+        <!-- MERCURY -->
+        <a-entity
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 8000; easing: linear">
+
+            <a-sphere
+                position="0.5 0.5 0"
+                radius="0.03"
+                color="gray">
+            </a-sphere>
+
+            <a-text
+                value="MERCURY"
+                position="0.35 0.65 0"
+                scale="0.25 0.25 0.25"
+                color="white">
+            </a-text>
+
+        </a-entity>
+
+        <!-- VENUS -->
+        <a-entity
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear">
+
+            <a-sphere
+                position="0.8 0.5 0"
+                radius="0.05"
+                color="orange">
+            </a-sphere>
+
+            <a-text
+                value="VENUS"
+                position="0.65 0.7 0"
+                scale="0.25 0.25 0.25"
+                color="white">
+            </a-text>
+
+        </a-entity>
+
+        <!-- EARTH -->
+        <a-entity
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 12000; easing: linear">
+
+            <a-sphere
+                position="1.1 0.5 0"
+                radius="0.05"
+                color="blue">
+            </a-sphere>
+
+            <a-text
+                value="EARTH"
+                position="0.95 0.7 0"
+                scale="0.25 0.25 0.25"
+                color="white">
+            </a-text>
+
+        </a-entity>
+
+        <!-- MARS -->
+        <a-entity
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 16000; easing: linear">
+
+            <a-sphere
+                position="1.4 0.5 0"
+                radius="0.04"
+                color="red">
+            </a-sphere>
+
+            <a-text
+                value="MARS"
+                position="1.25 0.65 0"
+                scale="0.25 0.25 0.25"
+                color="white">
+            </a-text>
+
+        </a-entity>
+
+        <!-- JUPITER -->
+        <a-entity
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 22000; easing: linear">
+
+            <a-sphere
+                position="1.8 0.5 0"
+                radius="0.09"
+                color="#d9a066">
+            </a-sphere>
+
+            <a-text
+                value="JUPITER"
+                position="1.55 0.8 0"
+                scale="0.25 0.25 0.25"
+                color="white">
+            </a-text>
+
+        </a-entity>
+
+        <!-- SATURN -->
+        <a-entity
+            animation="property: rotation; to: 0 360 0; loop: true; dur: 28000; easing: linear">
+
+            <a-sphere
+                position="2.2 0.5 0"
+                radius="0.08"
+                color="#c2b280">
+            </a-sphere>
+
+            <a-ring
+                position="2.2 0.5 0"
+                rotation="90 0 0"
+                radius-inner="0.1"
+                radius-outer="0.15"
+                color="gray">
+            </a-ring>
+
+            <a-text
+                value="SATURN"
+                position="1.95 0.8 0"
+                scale="0.25 0.25 0.25"
+                color="white">
+            </a-text>
+
+        </a-entity>
+
+        <!-- TITLE -->
+        <a-text
+            value="AR SOLAR SYSTEM"
+            position="-0.8 1.3 0"
+            scale="0.5 0.5 0.5"
+            color="cyan">
+        </a-text>
+
+    </a-marker>
+
+    <a-entity camera></a-entity>
+
+</a-scene>
+
+</body>
+</html>
